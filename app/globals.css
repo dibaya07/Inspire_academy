@@ -1,0 +1,68 @@
+@import "tailwindcss";
+
+@theme {
+  --color-maroon-50: #edf7f4;
+  --color-maroon-100: #d4ece2;
+  --color-maroon-200: #a8d8c5;
+  --color-maroon-300: #73bfa3;
+  --color-maroon-400: #42a380;
+  --color-maroon-500: #268765;
+  --color-maroon-600: #1b6b50;
+  --color-maroon-700: #0f523d;
+  --color-maroon-800: #0b3d2e;
+  --color-maroon-900: #072b20;
+  --color-maroon-950: #041c15;
+
+  --color-bottlegreen-50: #edf7f4;
+  --color-bottlegreen-100: #d4ece2;
+  --color-bottlegreen-200: #a8d8c5;
+  --color-bottlegreen-300: #73bfa3;
+  --color-bottlegreen-400: #42a380;
+  --color-bottlegreen-500: #268765;
+  --color-bottlegreen-600: #1b6b50;
+  --color-bottlegreen-700: #0f523d;
+  --color-bottlegreen-800: #0b3d2e;
+  --color-bottlegreen-900: #072b20;
+  --color-bottlegreen-950: #041c15;
+}
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+    font-feature-settings: "cv02", "cv03", "cv04", "cv11";
+  }
+
+  body {
+    background-color: #ffffff;
+    color: #1e293b;
+    font-sans: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, sans-serif;
+    overflow-x: hidden;
+  }
+}
+
+/* Custom Utilities for smooth animations and high-contrast accessibility */
+@keyframes pulseGlow {
+  0%, 100% { opacity: 0.8; transform: scale(1); }
+  50% { opacity: 1; transform: scale(1.03); }
+}
+
+.animate-pulse-glow {
+  animation: pulseGlow 3s infinite ease-in-out;
+}
+
+/* Glassmorphic border accent with high contrast */
+.maroon-gradient-border {
+  border: 1px solid rgba(15, 82, 61, 0.15);
+  box-shadow: 0 10px 30px -10px rgba(15, 82, 61, 0.08);
+}
+
+.maroon-card-hover {
+  transition: all 0.3s cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+.maroon-card-hover:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 14px 35px -10px rgba(15, 82, 61, 0.12);
+  border-color: rgba(15, 82, 61, 0.3);
+}
+

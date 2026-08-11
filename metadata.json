@@ -1,0 +1,6 @@
+{
+  "name": "Inspire Academy",
+  "description": "Premium educational tuition institute founded by Aakash Singh. Comprehensive coaching for Class 6th-12th, board preparation, and personalized home tuition services.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
